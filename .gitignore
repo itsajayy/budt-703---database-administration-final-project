@@ -1,0 +1,15 @@
+# Auto-generated .gitignore
+# Common large data and build artifacts
+*.csv
+*.h5
+*.pth
+*.zip
+*.tar
+*.gz
+*.7z
+*.mp4
+*.mov
+*.wav
+node_modules/
+__pycache__/
+*.ipynb_checkpoints/
