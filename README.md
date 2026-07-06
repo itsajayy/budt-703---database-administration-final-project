@@ -208,33 +208,22 @@ Since customer injuries were higher and more volatile than employee injuries, cu
 WMATA-Crime-Analysis/
 │
 ├── README.md
-├── BUDT703_Project_Report.docx
-├── data/
-│   ├── raw/
-│   │   ├── WMATA_crime_blotter_pdfs/
-│   │   ├── WMATA_public_records.xlsx
-│   │   └── metro_stations.csv
-│   │
-│   ├── processed/
-│   │   ├── combined_blotter_main.csv
-│   │   ├── daily_incidents_cleaned.csv
-│   │   ├── stations_with_coordinates.csv
-│   │   └── incidents_with_nearest_station.csv
+├── .gitignore
 │
-├── scripts/
-│   ├── download_wmata_pdfs.py
-│   ├── convert_pdfs_to_csv.py
-│   ├── combine_csvs.py
-│   ├── geocode_locations.py
-│   └── match_incidents_to_stations.py
+├── 703 for presentation (1).pdf
+├── 703_Project_Guidelines.pdf
+├── BUDT703_Project_0506_05_DDL.docx
+├── BUDT703_Project_0506_05_DML.sql
+├── BUDT703_Project_0506_05_Slides.pptx
+├── DailyIncident.xlsx
+├── Geocoding_and_Matching.ipynb
+├── Station.xlsx
 │
-├── sql/
-│   ├── create_tables.sql
-│   ├── create_views.sql
-│   └── business_transactions.sql
-│
-└── visuals/
-    └── charts/
+├── DDL/
+├── DML/
+├── Data/
+├── Final Deliverables/
+└── Tableau/
 ```
 
 ## Limitations
